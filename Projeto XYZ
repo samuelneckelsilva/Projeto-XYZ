@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Site da AlugaFacil Imoveis - Bem Vindo!</title>
+</head>
+<body bgcolor="#FFFFCC" text="#000000" link="#0000FF" vlink="#800080">
+
+  <center>
+    <h1><font color="#000080" face="Arial">*** ALUGA FÁCIL IMÓVEIS ***</font></h1>
+    <p><b><font face="Verdana" size="3">Encontre o lar perfeito para você e sua família, sem burocracia!!!</font></b></p>
+    
+    <marquee bgcolor="#FFCC00" scrollamount="4">
+      <b><font color="#FF0000" face="Arial">PROMOÇÃO DE ALUGUEL NESTE MÊS! CONFIRA ABAIXO NOSSOS IMÓVEIS!</font></b>
+    </marquee>
+  </center>
+
+  <hr size="4" color="#000080">
+
+  <center>
+    <h2><font color="#006600" face="Arial"><u>IMÓVEIS EM DESTAQUE</u></font></h2>
+
+    <h3><font color="#0000FF" face="Arial">1) Casa Moderna com Piscina</font></h3>
+    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" width="400" height="250" border="3" alt="Casa com piscina">
+    <p><font face="Arial">Linda casa com 3 quartos (sendo 1 suíte), sala ampla para dois ambientes, cozinha planejada e área de lazer completa com piscina e churrasqueira.</font></p>
+    <p><b><font color="#FF0000" size="4" face="Arial">Aluguel: R$ 3.200 / mês</font></b></p>
+
+    <hr width="60%" color="#CCCCCC">
+
+    <h3><font color="#0000FF" face="Arial">2) Apartamento Aconchegante no Centro</font></h3>
+    <img src="https://images.unsplash.com/photo-1502672260266-1c1de2d93688?w=800&q=80" width="400" height="250" border="3" alt="Interior do apartamento">
+    <p><font face="Arial">Apartamento de 2 quartos em localização privilegiada. Perto de supermercados, farmácias e transporte público. Ideal para casais ou estudantes.</font></p>
+    <p><b><font color="#FF0000" size="4" face="Arial">Aluguel: R$ 1.800 / mês</font></b></p>
+  </center>
+
+  <br>
+  <hr size="4" color="#000080">
+  <br>
+
+  <h2><font color="#006600" face="Arial">Como Alugar com a AlugaFácil?</font></h2>
+  
+  <table border="1" bgcolor="#FFFFFF" cellpadding="10" width="100%">
+    <tr>
+      <td>
+        <b><font color="#FF0000" face="Arial">ATENÇÃO:</font></b> 
+        <font face="Arial">Alugar um imóvel nunca foi tão rápido. Nosso processo é 100% digital e sem a necessidade de fiador em 90% dos casos!</font>
+      </td>
+    </tr>
+  </table>
+
+  <p><font face="Arial">Siga estes passos simples para pegar a chave do seu novo lar:</font></p>
+  <ul>
+    <li><font face="Arial"><b>1. Busque:</b> Navegue pelo nosso site e encontre o imóvel ideal.</font></li>
+    <li><font face="Arial"><b>2. Visite:</b> Agende uma visita presencial ou faça um tour virtual pelo próprio site.</font></li>
+    <li><font face="Arial"><b>3. Envie seus documentos:</b> Tudo feito pelo celular, de forma rápida e segura.</font></li>
+    <li><font face="Arial"><b>4. Assine o contrato:</b> Assinatura digital com validade jurídica.</font></li>
+    <li><font face="Arial"><b>5. Mude-se:</b> Pegue as chaves e aproveite sua nova casa!</font></li>
+  </ul>
+
+  <br>
+  <hr size="4" color="#000080">
+  <br>
+
+  <h2><font color="#006600" face="Arial">Média de Preços por Região</font></h2>
+  <p><font face="Arial">Confira a média de valores de aluguel de acordo com a localização e o tipo de imóvel:</font></p>
+
+  <table border="2" cellpadding="8" cellspacing="2" bgcolor="#FFFFFF" width="100%">
+    <tr bgcolor="#CCCCCC">
+      <th><font face="Arial">Região</font></th>
+      <th><font face="Arial">Tipo de Imóvel</font></th>
+      <th><font face="Arial">Média de Valor (Mensal)</font></th>
+    </tr>
+    <tr>
+      <td><font face="Arial">Centro</font></td>
+      <td><font face="Arial">Apartamento (2 Quartos)</font></td>
+      <td><font face="Arial">R$ 1.800 – R$ 2.500</font></td>
+    </tr>
+    <tr>
+      <td><font face="Arial">Zona Sul</font></td>
+      <td><font face="Arial">Casa (3 Quartos)</font></td>
+      <td><font face="Arial">R$ 3.000 – R$ 5.000</font></td>
+    </tr>
+    <tr>
+      <td><font face="Arial">Zona Norte</font></td>
+      <td><font face="Arial">Casa (2 Quartos)</font></td>
+      <td><font face="Arial">R$ 1.200 – R$ 2.000</font></td>
+    </tr>
+    <tr>
+      <td><font face="Arial">Região Metropolitana</font></td>
+      <td><font face="Arial">Chácara/Sítio</font></td>
+      <td><font face="Arial">R$ 2.500 – R$ 4.500</font></td>
+    </tr>
+  </table>
+
+  <br><br>
+
+  <hr size="2" color="#000000">
+  <center>
+    <p><font size="2" face="Arial">Site Criado por AlugaFácil Imóveis &copy; 2026 - Todos os direitos reservados</font></p>
+    <p><font size="2" face="Arial">Contato: contato@alugafacil.com.br | Telefone: (00) 1234-5678</font></p>
+  </center>
+
+</body>
+</html>
